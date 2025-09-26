@@ -21,12 +21,6 @@ def main():
     # PROBLEM TYPE
     problem = PoissonProblem()  # Define your PDE and boundary conditions here
 
-    # VISUALIZATION OPTIONS
-    show_mesh = True           # Plot the finite element mesh
-    show_solution = True       # Plot solution contours
-    show_3d = False           # Plot 3D surface (can be slow for large meshes)
-    show_comparison = True     # Compare FEM vs exact solution
-
     """
     SOLVER
     """
